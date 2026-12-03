@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+- Project analysis no longer reports an app as API-only when `config.api_only = true` is commented out in `config/application.rb` (#13)
+
 ## [0.2.1] - 2025-07-03
 
 ### Fixed
